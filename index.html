@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUST EEE TECHFEST 2026</title>
+    <!-- Fonts: Orbitron (Headers) & Rajdhani (Body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Layers -->
+    <div class="fixed-bg"></div>
+    <div class="grid-overlay"></div>
+    <div id="particles-js"></div>
+
+    <!-- Navigation -->
+    <nav class="hud-nav">
+        <div class="logo">SUST<span class="highlight">EEE</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#segments">Segments</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#sponsors">Sponsors</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home">
+        <div class="hero-content">
+            <div class="hero-decoration-top"></div>
+            <!-- Padded down via CSS for visibility -->
+            <h4 class="hero-sub">Department of EEE Presents</h4>
+            <h1 class="hero-title glitch" data-text="TECHFEST 2026">TECHFEST 2026</h1>
+            <p class="hero-desc">Igniting Innovation at Shahjalal University of Science & Technology</p>
+            
+            <!-- Countdown -->
+            <div class="countdown-wrapper">
+                <div class="time-box"><span id="days">00</span><small>DAYS</small></div>
+                <div class="time-box"><span id="hours">00</span><small>HRS</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>MIN</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>SEC</small></div>
+            </div>
+
+            <a href="#segments" class="btn-hud">Explore Segments <i class="fas fa-chevron-right"></i></a>
+        </div>
+    </header>
+
+    <!-- Segments Section (Dynamic) -->
+    <section id="segments" class="section-padding">
+        <div class="section-header">
+            <h2>Event <span class="highlight">Segments</span></h2>
+            <div class="line-deco"></div>
+        </div>
+        <div class="card-grid" id="segments-container"></div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section-padding">
+        <div class="section-header right-align">
+            <h2>Visual <span class="highlight">Gallery</span></h2>
+            <div class="line-deco"></div>
+        </div>
+        <div class="gallery-grid">
+            <!-- Replace these with real images -->
+            <div class="gallery-item"><img src="assets/gallery/event1.jpg" alt="Robotics Competition"></div>
+            <div class="gallery-item"><img src="assets/gallery/event2.jpg" alt="Tech Workshop"></div>
+            <div class="gallery-item"><img src="assets/gallery/event3.jpg" alt="Wireless Charging Vehicle"></div>
+            <div class="gallery-item"><img src="assets/gallery/event4.jpg" alt="EEE Festival-2018"></div>
+        </div>
+    </section>
+
+    <!-- Team Section (Dynamic) -->
+    <section id="team" class="section-padding">
+        <div class="section-header">
+            <h2>Core <span class="highlight">Team</span></h2>
+            <div class="line-deco"></div>
+        </div>
+        <div class="team-grid" id="team-container"></div>
+    </section>
+
+    <!-- Sponsors Section (Dynamic - Premium Layout) -->
+    <section id="sponsors" class="section-padding">
+        <div class="container">
+            <h2 class="section-title-center">Our <span class="highlight">Sponsors & Partners</span></h2>
+            <div class="sponsor-grid" id="sponsors-container"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Left Info, Right Map) -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="contact-split-layout">
+                
+                <!-- Left: Info & Icons -->
+                <div class="contact-left">
+                    <h2 class="contact-title">CONTACT <span class="highlight">US</span></h2>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Dept of EEE, IICT Building, SUST, Sylhet-3114</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>techfest@sust.edu</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+880 1711 000000</span>
+                        </div>
+                    </div>
+
+                    <!-- Clean Social Icons (No Box) -->
+                    <div class="contact-icons-row">
+                        <a href="https://wa.me/8801711000000" target="_blank" class="c-icon whatsapp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://facebook.com/yourpage" target="_blank" class="c-icon facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="c-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: Google Map -->
+                <div class="contact-right">
+                    <div class="map-frame-cyber">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3618.756284617302!2d91.83000631500373!3d24.90639998403217!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375055b80b7c7687%3A0x6b44788d90ee4265!2sShahjalal%20University%20of%20Science%20and%20Technology!5e0!3m2!1sen!2sbd!4v1626345678901!5m2!1sen!2sbd" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content-centered">
+            <p>&copy; 2026 SUST EEE Tech Fest. All Systems Nominal.</p>
+            <div class="socials-footer">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Popup -->
+    <div id="segment-modal" class="modal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content-hud">
+            <div class="modal-top-bar">
+                <span class="modal-id">SYS.INFO</span>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body">
+                <i id="modal-icon" class="fas fa-robot"></i>
+                <h2 id="modal-title">TITLE</h2>
+                <p id="modal-desc">Description...</p>
+                <div class="modal-actions">
+                    <a href="#" id="btn-rulebook" class="btn-hud small" target="_blank">Rulebook</a>
+                    <a href="#" id="btn-register" class="btn-hud small highlight-btn" target="_blank">Register</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
